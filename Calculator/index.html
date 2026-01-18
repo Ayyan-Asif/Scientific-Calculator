@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+    <div class="top">
+        <input type="text" id="display" readonly>
+        <button class="theme-btn" onclick="toggleTheme()">
+            <!-- Moon SVG -->
+            <svg viewBox="0 0 24 24">
+                <path d="M21 12.8A9 9 0 1111.2 3 7 7 0 0021 12.8z"/>
+            </svg>
+        </button>
+    </div>
+
+    <div class="buttons">
+        <!-- Clear -->
+        <button onclick="clearDisplay()">CLR
+        </button>
+
+        <!-- Delete -->
+        <button onclick="deleteLast()">
+            <svg viewBox="0 0 24 24">
+                <path d="M3 12h13l5-5v10l-5-5H3z"/>
+            </svg>
+        </button>
+
+        <!-- Percent -->
+        <button onclick="append('%')">%</button>
+        <button onclick="append('/')">÷</button>
+
+        <button onclick="append('7')">7</button>
+        <button onclick="append('8')">8</button>
+        <button onclick="append('9')">9</button>
+        <button onclick="append('*')">×</button>
+
+        <button onclick="append('4')">4</button>
+        <button onclick="append('5')">5</button>
+        <button onclick="append('6')">6</button>
+        <button onclick="append('-')">−</button>
+
+        <button onclick="append('1')">1</button>
+        <button onclick="append('2')">2</button>
+        <button onclick="append('3')">3</button>
+        <button onclick="append('+')">+</button>
+
+        <button onclick="append('0')">0</button>
+        <button onclick="append('.')">.</button>
+
+        <!-- Square -->
+        <button onclick="square()">x²</button>
+
+        <!-- Square Root SVG -->
+        <button onclick="sqrt()">
+            <svg viewBox="0 0 24 24">
+                <path d="M3 12l5 8 5-16h8"/>
+            </svg>
+        </button>
+
+        <button onclick="calculate()" class="equal">=</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
